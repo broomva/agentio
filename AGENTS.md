@@ -1,7 +1,6 @@
-# AGENTS.md
+# agentio
 
-> Compact, constraint-focused guide for AI agents operating on this repository.
-> Keep this file short. Link to docs/ for deep context.
+Instructions for every agent working in this repository. Keep this file short and link to `docs/` for detail.
 
 ## Repository Identity
 
@@ -22,6 +21,8 @@ All critical operations are single deterministic commands:
 | `make check`    | Lint + typecheck combined             | Makefile.harness               |
 | `make ci`       | Full CI pipeline (smoke+test+check)   | Makefile.harness               |
 | `make recover`  | Attempt automated recovery            | `scripts/control/recover.sh`   |
+| `make audit`    | Harness engineering audit             | Makefile.control               |
+| `make control-audit` | Control metalayer audit          | Makefile.control               |
 | `make web-e2e`  | Web end-to-end tests                  | `scripts/control/web_e2e.sh`   |
 | `make cli-e2e`  | CLI end-to-end tests                  | `scripts/control/cli_e2e.sh`   |
 
@@ -35,6 +36,7 @@ Before making changes:
 4. Make changes in small, atomic commits
 5. Run `make ci` before declaring work done
 6. Never push without passing `make ci`
+7. Justify a new package in `PLANS.md`
 
 ## Module Boundaries
 
